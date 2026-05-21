@@ -165,8 +165,9 @@ function App() {
               <strong>Audio recognition using python</strong>
               <span>2025</span>
               <p>
-                Delivered custom websites and landing pages for startups and
-                small businesses.
+                build audio recognition systems that analyze sound signals and
+                identify spoken words, patterns, or specific audio events in
+                real time.
               </p>
             </article>
           </div>
@@ -232,7 +233,7 @@ function App() {
             </p>
             <div className="social-links" style={{ marginTop: "24px" }}>
               <a
-                href="https://github.com/your-github-username"
+                href="https://github.com/Dagi-tm"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="button secondary"
